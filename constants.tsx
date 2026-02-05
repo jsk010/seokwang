@@ -1,5 +1,5 @@
 
-import { ThemeType, ThemeConfig, Sermon, ChurchEvent, ChurchData } from './types';
+import { ThemeType, ThemeConfig, Sermon, ChurchEvent, ChurchData } from './types.ts';
 
 export const THEME_CONFIGS: Record<ThemeType, ThemeConfig> = {
   [ThemeType.MODERN]: {

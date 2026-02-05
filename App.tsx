@@ -1,9 +1,9 @@
 
 import React, { useState, useEffect } from 'react';
-import { ThemeType, ViewType, ChurchData, Sermon, ChurchEvent } from './types';
-import ThemePreview from './components/ThemePreview';
+import { ThemeType, ViewType, ChurchData, Sermon, ChurchEvent } from './types.ts';
+import ThemePreview from './components/ThemePreview.tsx';
 import { Zap, Layers, Type, Lock, Unlock, X, Check, Key, Image as ImageIcon, Link as LinkIcon, Calendar as CalendarIcon, MapPin } from 'lucide-react';
-import { INITIAL_CHURCH_DATA } from './constants';
+import { INITIAL_CHURCH_DATA } from './constants.tsx';
 
 const App: React.FC = () => {
   const [currentTheme, setCurrentTheme] = useState<ThemeType>(ThemeType.MODERN);
