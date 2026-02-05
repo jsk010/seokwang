@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { ThemeType, ChurchData, Sermon, ChurchEvent } from './types';
 import ThemePreview from './components/ThemePreview';
-import { Layout, Zap, Layers, Type, Lock, Unlock, X, Check, Key } from 'lucide-react';
+import { Zap, Layers, Type, Lock, Unlock, X, Check, Key } from 'lucide-react';
 import { INITIAL_CHURCH_DATA } from './constants';
 
 const App: React.FC = () => {
