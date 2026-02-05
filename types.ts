@@ -5,6 +5,13 @@ export enum ThemeType {
   MINIMAL = 'MINIMAL'
 }
 
+export enum ViewType {
+  HOME = 'HOME',
+  WELCOME = 'WELCOME',
+  SERMONS = 'SERMONS',
+  COMMUNITY = 'COMMUNITY'
+}
+
 export interface Sermon {
   id: string;
   title: string;
@@ -26,10 +33,30 @@ export interface ChurchEvent {
 }
 
 export interface ChurchData {
+  // Home / Hero
   heroTitle: string;
   heroHighlight: string;
   heroSubtext: string;
   heroImage: string;
+  
+  // Welcome Page
+  welcomeTitle: string;
+  welcomeSubtext: string;
+  visionText: string;
+  historyText: string;
+  leadershipText: string;
+  pastorGreeting: string;
+  pastorName: string;
+  pastorTitle: string;
+  pastorImage: string;
+  
+  // Community Page
+  communityTitle: string;
+  communityIntro: string;
+  registrationTitle: string;
+  registrationSubtext: string;
+  
+  // Lists
   sermons: Sermon[];
   events: ChurchEvent[];
 }

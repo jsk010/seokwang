@@ -36,6 +36,22 @@ export const INITIAL_CHURCH_DATA: ChurchData = {
   heroHighlight: "서광교회",
   heroSubtext: "세상의 소음 속에서 당신의 영혼이 쉴 수 있는 곳, 서광교회는 언제나 당신을 기다립니다.",
   heroImage: "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&q=80&w=2000",
+  
+  welcomeTitle: "환영합니다",
+  welcomeSubtext: "서광교회는 복음의 능력으로 삶을 변화시키고 세상에 빛을 전하는 사랑의 공동체입니다.",
+  visionText: "모든 성도가 그리스도의 제자가 되어 세상을 변화시키는 믿음의 공동체",
+  historyText: "30년 전 이 땅에 복음의 씨앗을 심고 오늘날까지 은혜로 성장해온 서광교회",
+  leadershipText: "사랑과 헌신으로 성도들을 섬기며 하나님의 말씀을 전하는 사역자들",
+  pastorGreeting: "주님의 평강이 여러분과 함께하시길 기원합니다. 서광교회는 누구에게나 열려 있는 안식처입니다. 상처받은 마음이 치유되고 새로운 소망을 발견하는 축복의 자리에 여러분을 초대합니다.",
+  pastorName: "김다윗 담임목사",
+  pastorTitle: "서광교회 당회장",
+  pastorImage: "https://picsum.photos/seed/pastor/200",
+
+  communityTitle: "서광 커뮤니티",
+  communityIntro: "함께 나누고 성장하는 기쁨이 있는 곳입니다.",
+  registrationTitle: "성도가 되어 주시겠습니까?",
+  registrationSubtext: "하나님을 경험하고 이웃을 사랑하는 여정에 여러분을 초대합니다. 등록 안내 및 상담은 언제나 환영합니다.",
+
   sermons: [
     {
       id: '1',
