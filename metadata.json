@@ -1,8 +1,10 @@
+
 {
   "name": "SacredSpaces - Church Website Templates",
   "description": "A high-end church website application featuring multiple template styles, sermon management, and an AI-powered meditation assistant.",
   "requestFramePermissions": [
     "camera",
-    "microphone"
+    "microphone",
+    "geolocation"
   ]
 }
